@@ -32,10 +32,9 @@
 
 ### Featured Projects
 
-* **[Handcrafted Haven](https://handcrafted-haven-team14.vercel.app/)** — *Collaborative artisan e-commerce marketplace built with Next.js, Tailwind CSS, and robust order management controller logic.*
-* **[CineVibe](https://meetlawrence.github.io/wdd330/cinevibe/index.html)** — *Dynamic movie exploration platform consuming The Movie Database and YouTube APIs for real-time trending media and embedded trailers.*
-* **[Campus Food Discovery (AbegChop)](https://meetlawrence.github.io/wdd231/project/index.html)** — *Mobile-first web application designed for students to browse local vendor menus with fast loading performance.*
-
+- **[The EliteGlam](https://theeliteglam.com)** — *Full-stack pageant event and voting platform built with Next.js, TypeScript, Prisma, PostgreSQL, and Paystack, featuring contestant profiles, paid voting, event ticketing, and an administrative dashboard.*
+- **[Handcrafted Haven](https://handcrafted-haven-team14.vercel.app/)** — *Collaborative artisan e-commerce marketplace built with Next.js, TypeScript, Tailwind CSS, and robust order management controller logic.*
+- **[CineVibe](https://meetlawrence.github.io/wdd330/cinevibe/index.html)** — *Dynamic movie exploration platform consuming The Movie Database and YouTube APIs for real-time trending media and embedded trailers.*
 ---
 
 ### GitHub Metrics & Stats
